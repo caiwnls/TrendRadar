@@ -5,7 +5,7 @@ const DEFAULT_HEADER = `# ══════════════════
 #                TrendRadar 联网搜索任务配置文件
 #                         Version: 1.0.0
 # ═══════════════════════════════════════════════════════════════
-# 可视化配置编辑器地址: https://sansan0.github.io/TrendRadar/
+# 可视化配置编辑器地址: https://caiwnls.github.io/TrendRadar/
 `
 
 function normalizeDomain(raw: string): string {

@@ -54,7 +54,7 @@ const VALID_SECTIONS = new Set<SectionId>([
 const VALID_TABS = new Set<SourcesSubTab>(['hotlist', 'rss', 'search'])
 const VALID_FILES = new Set<ConfigFileKey>(ALL_CONFIG_FILES)
 
-const SITE_BASE_URL = 'https://sansan0.github.io/TrendRadar/'
+const SITE_BASE_URL = 'https://caiwnls.github.io/TrendRadar/'
 
 export function canSyncBrowserUrl(loc: LocationLike | null | undefined): boolean {
   if (!loc) return false

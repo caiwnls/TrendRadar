@@ -9,7 +9,7 @@
 # TrendRadar MCP Hakkında Sık Sorulan Sorular
 
 <!-- sync:mcp-faq-version:start -->
-> MCP Server **v5.0.0** · 31 araç · 5 kaynak · [İstemci kurulumu ve uzaktan erişim](README-TR.md#mcp-clients) · [Resmî MCP belgeleri](https://trendradar.sandev.cc/tr/docs/mcp-guide/)
+> MCP Server **v5.0.0** · 31 araç · 5 kaynak · [İstemci kurulumu ve uzaktan erişim](README-TR.md#mcp-clients) · [Resmî MCP belgeleri](https://caiwnls.github.io/TrendRadar/tr/docs/mcp-guide/)
 <!-- sync:mcp-faq-version:end -->
 
 ## İlk Bağlantı
@@ -18,7 +18,7 @@
 2. Streamable HTTP için `uv run trendradar-mcp --transport http` başlatın ve istemciyi `http://127.0.0.1:3333/mcp` adresine bağlayın. `MCP_HTTP_TOKEN` boşsa kimlik doğrulama kapalıdır. Bir değer tanımladıktan sonra sunucuyu yeniden başlatın ve her istekte `Authorization: Bearer <token>` başlığını gönderin. Uzaktan erişim için HTTPS ters vekil kurup tokensız isteklerin `401` döndürdüğünü doğrulayın veya SSH tüneli kullanın. Belirteç yalnızca HTTP için geçerlidir.
 3. İlk olarak “Yerel arşivde hangi günlere ait veri var? `search_news` ile 1 Ocak 2026 tarihli 5 AI başlığını bağlantılarıyla bul.” diye deneyin. Depoda 2025-12-30 ile 2026-01-04 arasındaki örnek gündem ve RSS verileri bulunur. Soruları sohbete yazın; fonksiyon gösterimi istemcinin çağıracağı MCP aracını ve parametrelerini belirtir.
 
-İstemcide araç çağrısı (tool calling) destekleyen istediğiniz bir yapay zekâ modelini seçin (Claude, OpenAI, Gemini, DeepSeek, Ollama, SiliconFlow vb.). Yerel verileri okumak için MCP sunucusunda model API anahtarı gerekmez. Daha fazla örnek ve istemci şablonu için [resmî MCP belgelerine](https://trendradar.sandev.cc/tr/docs/mcp-guide/) ve [ayrıntılı İngilizce MCP SSS sayfasına](README-MCP-FAQ-EN.md) göz atabilirsiniz.
+İstemcide araç çağrısı (tool calling) destekleyen istediğiniz bir yapay zekâ modelini seçin (Claude, OpenAI, Gemini, DeepSeek, Ollama, SiliconFlow vb.). Yerel verileri okumak için MCP sunucusunda model API anahtarı gerekmez. Daha fazla örnek ve istemci şablonu için [resmî MCP belgelerine](https://caiwnls.github.io/TrendRadar/tr/docs/mcp-guide/) ve [ayrıntılı İngilizce MCP SSS sayfasına](README-MCP-FAQ-EN.md) göz atabilirsiniz.
 
 ## Araç Özeti
 
@@ -386,7 +386,7 @@ Dokuz kanalın yapılandırmasını ve ayar kaynağını denetler. `config/confi
 
 - **Yapay zekâ sonuçları özetleyip bazılarını atlıyorsa:** Açıkça şu istemi verin: *“Dönen tüm kayıtları özetlemeden sırayla listele ve toplam kayıt sayısını belirt.”*
 - **Dün veya geçmiş tarih sorgusu boş dönüyorsa:** Önce `list_available_dates(source="local")` ile `news` / `rss` / `search` için mevcut günleri denetleyin veya `sync_from_remote` ile uzak arşivden eşitleyin.
-- **`401` veya bağlantı hatası alıyorsanız:** HTTP modunda sunucunun `127.0.0.1:3333/mcp` üzerinde çalıştığını ve `Authorization: Bearer <token>` başlığının `MCP_HTTP_TOKEN` ile eşleştiğini kontrol edin; stdio modunda istemcinin proje kökünden başladığını doğrulayın. Ayrıntılar için [uzaktan erişim rehberine](https://trendradar.sandev.cc/tr/docs/mcp-remote/) bakın.
+- **`401` veya bağlantı hatası alıyorsanız:** HTTP modunda sunucunun `127.0.0.1:3333/mcp` üzerinde çalıştığını ve `Authorization: Bearer <token>` başlığının `MCP_HTTP_TOKEN` ile eşleştiğini kontrol edin; stdio modunda istemcinin proje kökünden başladığını doğrulayın. Ayrıntılar için [uzaktan erişim rehberine](https://caiwnls.github.io/TrendRadar/tr/docs/mcp-remote/) bakın.
 - **Çok araçlı analiz istemi örneği:** *“Önce `list_available_dates` ile son 7 günün verisi olan günlerini kontrol et, ardından `analyze_topic_trend` ile AI eğilimini çıkar, `aggregate_news` ile benzer haberleri grupla ve kısa bir özet hazırla.”*
 
-[↑ TrendRadar](README-TR.md) · [Resmî MCP Belgeleri](https://trendradar.sandev.cc/tr/docs/mcp-guide/) · [Ayrıntılı SSS (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
+[↑ TrendRadar](README-TR.md) · [Resmî MCP Belgeleri](https://caiwnls.github.io/TrendRadar/tr/docs/mcp-guide/) · [Ayrıntılı SSS (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)

@@ -28,7 +28,7 @@
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  /* Aligned with TrendRadar Official Site (trendradar.sandev.cc) */
+  /* Aligned with TrendRadar Official Site (caiwnls.github.io/TrendRadar) */
   --bg-base: #fafbfc;
   --bg-surface: #ffffff;
   --bg-elevated: #ffffff;
@@ -191,7 +191,7 @@ body {
   background: rgba(77, 168, 218, 0.34);
 }
 
-/* Official brand gradient wordmark (matches trendradar.sandev.cc) */
+/* Official brand gradient wordmark (matches caiwnls.github.io/TrendRadar) */
 .tr-brand-gradient {
   background: linear-gradient(120deg, #6bc0ed 0%, #4da8da 42%, #7c6cf0 100%);
   -webkit-background-clip: text;

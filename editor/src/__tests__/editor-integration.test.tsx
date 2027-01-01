@@ -316,8 +316,8 @@ const cases: Array<[string, () => Promise<void>]> = [
   }],
   ['AI presets keep 3 core 1x3 options, support links target #personal-support in zh/en, and line jump shows full localized label', async () => {
     assert.deepEqual(AI_PROVIDER_PRESETS.map((p) => p.id), ['deepseek', 'ollama', 'relay'])
-    assert.equal(getPersonalSupportUrl('zh'), 'https://trendradar.sandev.cc/zh/credits/#personal-support')
-    assert.equal(getPersonalSupportUrl('en'), 'https://trendradar.sandev.cc/en/credits/#personal-support')
+    assert.equal(getPersonalSupportUrl('zh'), 'https://caiwnls.github.io/TrendRadar/zh/credits/#personal-support')
+    assert.equal(getPersonalSupportUrl('en'), 'https://caiwnls.github.io/TrendRadar/en/credits/#personal-support')
 
     localStorage.setItem('tr_editor_workspace_mode', 'pro')
     await mount(<><SideNav /><ProFileLocation /><AiSection /></>)
@@ -326,10 +326,10 @@ const cases: Array<[string, () => Promise<void>]> = [
     assert.equal(host.querySelectorAll('.cm-editor').length, 0)
     assert.ok(host.textContent?.includes('跳转至第'))
     const supportLink = [...host.querySelectorAll('a')].find((a) => a.textContent?.includes('支持项目'))!
-    assert.equal(supportLink.getAttribute('href'), 'https://trendradar.sandev.cc/zh/credits/#personal-support')
+    assert.equal(supportLink.getAttribute('href'), 'https://caiwnls.github.io/TrendRadar/zh/credits/#personal-support')
     await act(async () => editor.setLang('en'))
     assert.ok(host.textContent?.includes('Jump to Line'))
-    assert.equal(supportLink.getAttribute('href'), 'https://trendradar.sandev.cc/en/credits/#personal-support')
+    assert.equal(supportLink.getAttribute('href'), 'https://caiwnls.github.io/TrendRadar/en/credits/#personal-support')
   }],
   ['top bar keeps Pro Config menu unchanged while Guided moves Config hover menu to SideNav above Support', async () => {
     await mount(<><TopNavBar mobileNavOpen={false} onToggleMobileNav={() => {}} /><SideNav /><ImportSyncDialog /></>)
@@ -427,9 +427,9 @@ const cases: Array<[string, () => Promise<void>]> = [
     assert.ok(subText.includes('毛主席足迹地图'))
     assert.ok(subText.includes('在线浏览地图'))
     assert.equal(subText.includes('版本发布'), false)
-    const repoLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://github.com/sansan0/TrendRadar')
-    const maoRepoLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://github.com/sansan0/mao-map')
-    const maoSiteLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://sansan0.github.io/mao-map/')
+    const repoLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://github.com/caiwnls/TrendRadar')
+    const maoRepoLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://github.com/caiwnls/mao-map')
+    const maoSiteLink = [...document.body.querySelectorAll('a')].find((a) => a.getAttribute('href') === 'https://caiwnls.github.io/mao-map/')
     assert.ok(repoLink && maoRepoLink && maoSiteLink)
 
     await act(async () => {

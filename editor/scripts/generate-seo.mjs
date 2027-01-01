@@ -6,7 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distDir = process.env.EDITOR_DIST_DIR
   ? path.resolve(process.env.EDITOR_DIST_DIR)
   : path.resolve(__dirname, '../dist')
-const SITE_URL = 'https://sansan0.github.io/TrendRadar/'
+const SITE_URL = 'https://caiwnls.github.io/TrendRadar/'
 const EN_SITE_URL = `${SITE_URL}en/`
 const today = new Date().toISOString().slice(0, 10)
 
@@ -44,7 +44,7 @@ const enHtml = `<!doctype html>
       name="keywords"
       content="TrendRadar, TrendRadar Config Editor, TrendRadar Visual Config Studio, config.yaml generator, frequency_words.txt, search_queries.txt, timeline.yaml, news aggregator config, RSS feed editor, AI news filter, MCP Server"
     />
-    <meta name="author" content="sansan0 / TrendRadar" />
+    <meta name="author" content="caiwnls / TrendRadar" />
     <meta name="application-name" content="TrendRadar Visual Config Studio" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -74,7 +74,7 @@ const enHtml = `<!doctype html>
     <meta property="og:url" content="${EN_SITE_URL}" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="zh_CN" />
-    <meta property="og:image" content="https://trendradar.sandev.cc/images/og-image.png" />
+    <meta property="og:image" content="https://caiwnls.github.io/TrendRadar/images/og-image.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -87,7 +87,7 @@ const enHtml = `<!doctype html>
       name="twitter:description"
       content="Online visual configuration studio for TrendRadar — edit config.yaml, keyword rules, web search topics, and 7x24h push timelines locally in your browser."
     />
-    <meta name="twitter:image" content="https://trendradar.sandev.cc/images/og-image.png" />
+    <meta name="twitter:image" content="https://caiwnls.github.io/TrendRadar/images/og-image.png" />
 
     <!-- Structured Data (Schema.org WebApplication + FAQPage for Google Rich Results & AI / GEO) -->
     <script type="application/ld+json">
@@ -115,11 +115,11 @@ const enHtml = `<!doctype html>
             },
             "isPartOf": {
               "@type": "SoftwareApplication",
-              "@id": "https://trendradar.sandev.cc/#software",
+              "@id": "https://caiwnls.github.io/TrendRadar/#software",
               "name": "TrendRadar",
-              "url": "https://trendradar.sandev.cc/en/",
+              "url": "https://caiwnls.github.io/TrendRadar/en/",
               "sameAs": [
-                "https://github.com/sansan0/TrendRadar",
+                "https://github.com/caiwnls/TrendRadar",
                 "https://hub.docker.com/r/wantcat/trendradar"
               ]
             },
@@ -237,9 +237,9 @@ const enHtml = `<!doctype html>
         </ul>
         <p>
           <a href="../" hreflang="zh-CN" lang="zh-CN">中文版</a> ·
-          <a href="https://trendradar.sandev.cc/en/">Official Website</a> ·
-          <a href="https://trendradar.sandev.cc/en/docs/quick-start/">Quick Start Docs</a> ·
-          <a href="https://github.com/sansan0/TrendRadar">GitHub (sansan0/TrendRadar)</a> ·
+          <a href="https://caiwnls.github.io/TrendRadar/en/">Official Website</a> ·
+          <a href="https://caiwnls.github.io/TrendRadar/en/docs/quick-start/">Quick Start Docs</a> ·
+          <a href="https://github.com/caiwnls/TrendRadar">GitHub (caiwnls/TrendRadar)</a> ·
           <a href="https://sandev.cc/">Author Blog (sandev.cc)</a>
         </p>
       </main>
@@ -321,9 +321,9 @@ TrendRadar 可视化配置编辑器是 TrendRadar 开源项目的官方纯前端
 
 - Live Web App (中文): ${SITE_URL}
 - Live Web App (English): ${EN_SITE_URL}
-- Official Website & Docs (中文): https://trendradar.sandev.cc/zh/
-- Official Website & Docs (English): https://trendradar.sandev.cc/en/
-- GitHub Repository: https://github.com/sansan0/TrendRadar
+- Official Website & Docs (中文): https://caiwnls.github.io/TrendRadar/zh/
+- Official Website & Docs (English): https://caiwnls.github.io/TrendRadar/en/
+- GitHub Repository: https://github.com/caiwnls/TrendRadar
 - Docker Hub: https://hub.docker.com/r/wantcat/trendradar
 - Author Blog: https://sandev.cc/
 - License: GPL-3.0

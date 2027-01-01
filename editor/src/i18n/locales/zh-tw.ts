@@ -2198,7 +2198,7 @@ export const ZH_TW_DICT: Record<string, string> = {
   "View modes help": "檢視說明",
   "Visit GitHub Profile": "進入 GitHub 主頁",
   "Visit Homepage": "進入官網首頁",
-  "Visit TrendRadar Website": "訪問 TrendRadar 官網 (trendradar.sandev.cc)",
+  "Visit TrendRadar Website": "訪問 TrendRadar 官網 (caiwnls.github.io/TrendRadar)",
   "Visual": "視覺化",
   "Visual Editor": "右側視覺表單",
   "Visual: Opens the guided visual UI for the current section.": "視覺化：將當前所在區塊切換為圖形化嚮導介面，適合新增規則、點選開關或試跑測試。",

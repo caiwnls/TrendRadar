@@ -2,7 +2,7 @@
 
 <!-- sync:banner:start -->
 <p align="center">
-  <a href="https://github.com/sansan0/TrendRadar" title="TrendRadar">
+  <a href="https://github.com/caiwnls/TrendRadar" title="TrendRadar">
     <img src="_image/banner.webp" alt="TrendRadar – News briefings tailored to your interests" width="100%">
   </a>
 </p>
@@ -11,7 +11,7 @@
 Deploy in <strong>30 seconds</strong> — Say goodbye to endless scrolling, only see the news you truly care about
 
 <!-- sync:site-links:start -->
-<a href="https://trendradar.sandev.cc/en/" title="TrendRadar Official Website"><strong>🌐 Official Website</strong></a> · <a href="https://trendradar.sandev.cc/en/docs/quick-start/" title="TrendRadar Docs"><strong>📖 Documentation</strong></a> · <a href="https://trendradar.sandev.cc/en/docs/self-hosted-sources/" title="Self-hosted news sources with AI"><strong>AI Self-Hosted Sources</strong></a>
+<a href="https://caiwnls.github.io/TrendRadar/en/" title="TrendRadar Official Website"><strong>🌐 Official Website</strong></a> · <a href="https://caiwnls.github.io/TrendRadar/en/docs/quick-start/" title="TrendRadar Docs"><strong>📖 Documentation</strong></a> · <a href="https://caiwnls.github.io/TrendRadar/en/docs/self-hosted-sources/" title="Self-hosted news sources with AI"><strong>AI Self-Hosted Sources</strong></a>
 <!-- sync:site-links:end -->
 
 <!-- sync:feature-badges:start -->
@@ -41,17 +41,17 @@ Deploy in <strong>30 seconds</strong> — Say goodbye to endless scrolling, only
 <!-- sync:feature-badges:end -->
 
 <!-- sync:rank-badges:start -->
-<a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="sansan0%2FTrendRadar | Trendshift" width="250" height="55"/></a>
-<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=sansan0/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=sansan0/trendradar" width="196" height="55" /></picture></a>
+<a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="caiwnls%2FTrendRadar | Trendshift" width="250" height="55"/></a>
+<a href="https://www.star-history.com/?type=date&repos=caiwnls%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=caiwnls/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=caiwnls/trendradar" width="196" height="55" /></picture></a>
 <!-- sync:rank-badges:end -->
 
 <!-- sync:core-badges:start -->
-[![GitHub Stars](https://img.shields.io/github/stars/sansan0/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=FFC21A)](https://github.com/sansan0/TrendRadar/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/sansan0/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=4DE4BD)](https://github.com/sansan0/TrendRadar/network/members)
-[![Follow @heysandev on X](https://img.shields.io/badge/follow-heysandev-D7373F?style=flat-square&logo=x&logoColor=white)](https://x.com/heysandev)
+[![GitHub Stars](https://img.shields.io/github/stars/caiwnls/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=FFC21A)](https://github.com/caiwnls/TrendRadar/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/caiwnls/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=4DE4BD)](https://github.com/caiwnls/TrendRadar/network/members)
+[![Follow @jack_c10066 on X](https://img.shields.io/badge/follow-jack_c10066-D7373F?style=flat-square&logo=x&logoColor=white)](https://x.com/jack_c10066)
 <br>
 [![License](https://img.shields.io/badge/license-GPL--3.0-DDE7EF.svg?style=flat&labelColor=34495E)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v6.13.0-7C3AED.svg?style=flat&labelColor=34495E)](https://github.com/sansan0/TrendRadar)
+[![Version](https://img.shields.io/badge/version-v6.13.0-7C3AED.svg?style=flat&labelColor=34495E)](https://github.com/caiwnls/TrendRadar)
 [![MCP](https://img.shields.io/badge/MCP-v5.0.0-C52477.svg?style=flat&labelColor=34495E)](#mcp-clients)
 [![TrendRadar Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar?style=flat&labelColor=34495E&color=58D5FF&logo=docker&logoColor=white&label=TrendRadar%20Pulls)](https://hub.docker.com/r/wantcat/trendradar)
 [![MCP Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar-mcp?style=flat&labelColor=34495E&color=58D5FF&logo=docker&logoColor=white&label=MCP%20Pulls)](https://hub.docker.com/r/wantcat/trendradar-mcp)
@@ -158,7 +158,7 @@ After communication, the author indicated no concerns about server pressure, but
 
 <!-- sync:sponsors:start -->
 <p align="center">
-<a href="https://trendradar.sandev.cc/en/sponsors/">Interested in sponsoring? View sponsorship and partnership details</a>
+<a href="https://caiwnls.github.io/TrendRadar/en/sponsors/">Interested in sponsoring? View sponsorship and partnership details</a>
 </p>
 <!-- sync:sponsors:end -->
 
@@ -198,18 +198,18 @@ This contributes to the sustainable maintenance of the project and the growth of
 ### 🧩 SanFrame by the creator of TrendRadar
 
 <!-- sync:sanframe:start -->
-<a href="https://ocr.sandev.cc/en/"><img src="_image/banner-sanframe.webp" alt="Visit SanFrame, a workspace for your clipboard and files" width="100%"></a>
+<a href="https://caiwnls.github.io/TrendRadar/en/"><img src="_image/banner-sanframe.webp" alt="Visit SanFrame, a workspace for your clipboard and files" width="100%"></a>
 
 **Drag items together to group them.** Collect screenshots, copied text and files on your computer, then drop them into notes, boards or plans. Revisit linked images anytime and archive items in one click. AI assistance and device transfers are optional.
 
-**[Explore and download SanFrame →](https://ocr.sandev.cc/en/)** · Windows / macOS · All features free · No account required · [Zero telemetry](https://ocr.sandev.cc/en/privacy/)
+**[Explore and download SanFrame →](https://caiwnls.github.io/TrendRadar/en/)** · Windows / macOS · All features free · No account required · [Zero telemetry](https://caiwnls.github.io/TrendRadar/en/privacy/)
 <!-- sync:sanframe:end -->
 
 <br>
 
 ## 📝 Changelog
 
->**📌 Check Latest Updates**: **[Original Repository Changelog](https://github.com/sansan0/TrendRadar/blob/main/README-EN.md#-changelog)**:
+>**📌 Check Latest Updates**: **[Original Repository Changelog](https://github.com/caiwnls/TrendRadar/blob/main/README-EN.md#-changelog)**:
 - **Tip**: Check [Changelog] to understand specific [Features]
 
 
@@ -280,7 +280,7 @@ This contributes to the sustainable maintenance of the project and the growth of
 
 ### 2026/05/15 - v6.7.0
 
-- **Markdown Export**: New Markdown option in the report export dropdown — generate structured text with clickable links, perfect for LLM processing and cross-platform sharing ([#1121](https://github.com/sansan0/TrendRadar/issues/1121))
+- **Markdown Export**: New Markdown option in the report export dropdown — generate structured text with clickable links, perfect for LLM processing and cross-platform sharing ([#1121](https://github.com/caiwnls/TrendRadar/issues/1121))
 - **RSS GUID Deduplication**: RSS storage now supports GUID field with priority order guid > url, preventing duplicate entries caused by URL changes for the same article
 - **Empty Title Protection**: Full-chain fallback logic across parser, renderer, and translation backfill ensures items without titles still display properly
 - **Translation Quality Enhancement**: Translation prompt now enforces numbered-item ordering preservation; empty translation results no longer overwrite original titles
@@ -640,7 +640,7 @@ This update refactors the push message structure into five distinct core section
 > 📖 **Detailed Configuration Tutorial**: [Quick Start - Bark Push](#-quick-start)
 
 **🐛 Bug Fix**
-- Fixed issue where `ntfy_server_url` in `config.yaml` was ignored ([#345](https://github.com/sansan0/TrendRadar/issues/345))
+- Fixed issue where `ntfy_server_url` in `config.yaml` was ignored ([#345](https://github.com/caiwnls/TrendRadar/issues/345))
 
 **🔧 Upgrade Instructions**:
 - **GitHub Fork Users**: Update `main.py`, `config/config.yaml`, `.github/workflows/crawler.yml`
@@ -756,7 +756,7 @@ This update refactors the push message structure into five distinct core section
 
 ### 2025/10/10 - v2.4.3
 
-> Thanks to [nidaye996](https://github.com/sansan0/TrendRadar/issues/98) for discovering the UX issue
+> Thanks to [nidaye996](https://github.com/caiwnls/TrendRadar/issues/98) for discovering the UX issue
 
 - **Updates**:
   - Refactored "Silent Push Mode" naming to "Push Time Window Control", improving feature comprehension
@@ -798,7 +798,7 @@ This update refactors the push message structure into five distinct core section
 
 ### 2025/09/26 - v2.3.2
 
-- Fixed email notification config check being missed ([#88](https://github.com/sansan0/TrendRadar/issues/88))
+- Fixed email notification config check being missed ([#88](https://github.com/caiwnls/TrendRadar/issues/88))
 
 **Fix Description**:
 - Solved the issue where system still prompted "No webhook configured" even with correct email notification setup
@@ -914,7 +914,7 @@ WeWork and Telegram push messages have length limits, I adopted splitting messag
 ### 2025/06/21 - v1.2.1
 
 Before this version, not only main.py needs copy replacement, crawler.yml also needs you to copy replacement
-https://github.com/sansan0/TrendRadar/blob/master/.github/workflows/crawler.yml
+https://github.com/caiwnls/TrendRadar/blob/master/.github/workflows/crawler.yml
 
 
 ### 2025/06/19 - v1.2.0
@@ -1033,7 +1033,7 @@ Pro mode lets you edit all seven files side by side, including the main settings
 
 The interface supports Simplified Chinese, Traditional Chinese, English, German, Japanese, Korean, Russian and Turkish. Configuration templates are available in Chinese and English.
 
-👉 **Try it online**: [https://sansan0.github.io/TrendRadar/](https://sansan0.github.io/TrendRadar/)
+👉 **Try it online**: [https://caiwnls.github.io/TrendRadar/](https://caiwnls.github.io/TrendRadar/)
 
 <img src="_image/editor.png" alt="Visual Configuration Editor" width="80%">
 
@@ -1270,7 +1270,7 @@ Transform from "algorithm recommendation captivity" to "actively getting the inf
 
 ## 🚀 Quick Start
 
-> **Reminder**: You should first **[check the latest official documentation](https://github.com/sansan0/TrendRadar?tab=readme-ov-file)** to ensure the configuration steps are up to date.
+> **Reminder**: You should first **[check the latest official documentation](https://github.com/caiwnls/TrendRadar?tab=readme-ov-file)** to ensure the configuration steps are up to date.
 
 ### Choose the Deployment Method That Fits You
 
@@ -1308,7 +1308,7 @@ Transform from "algorithm recommendation captivity" to "actively getting the inf
    **2. Clone and run**
 
    ```bash
-   git clone https://github.com/sansan0/TrendRadar.git
+   git clone https://github.com/caiwnls/TrendRadar.git
    cd TrendRadar
    uv sync          # Automatically installs Python and project dependencies
    uv run python -m trendradar
@@ -1328,7 +1328,7 @@ Transform from "algorithm recommendation captivity" to "actively getting the inf
 
    > ⚠️ Note:
    > - Any mention of "Fork" in this document can be understood as "Use this template"
-   > - Using Fork may cause runtime issues, see [Issue #606](https://github.com/sansan0/TrendRadar/issues/606)
+   > - Using Fork may cause runtime issues, see [Issue #606](https://github.com/caiwnls/TrendRadar/issues/606)
 
    <br>
 
@@ -1598,14 +1598,14 @@ Email notifications require **three secrets** (`EMAIL_FROM`, `EMAIL_PASSWORD`, a
 > **Auto-detect**: When using above emails, no need to manually configure `EMAIL_SMTP_SERVER` and `EMAIL_SMTP_PORT`, system auto-detects.
 >
 > **Feedback Notice**:
-> - If you successfully test with **other email providers**, please open an [Issue](https://github.com/sansan0/TrendRadar/issues) to let us know, we'll add to support list
-> - If above email configurations are incorrect or unusable, please also open an [Issue](https://github.com/sansan0/TrendRadar/issues) for feedback to help improve the project
+> - If you successfully test with **other email providers**, please open an [Issue](https://github.com/caiwnls/TrendRadar/issues) to let us know, we'll add to support list
+> - If above email configurations are incorrect or unusable, please also open an [Issue](https://github.com/caiwnls/TrendRadar/issues) for feedback to help improve the project
 >
 > **Special Thanks**:
-> - Thanks to [@DYZYD](https://github.com/DYZYD) for contributing 189 Mail (189.cn) configuration and completing self-send-receive testing ([#291](https://github.com/sansan0/TrendRadar/issues/291))
-> - Thanks to [@longzhenren](https://github.com/longzhenren) for contributing Aliyun Mail (aliyun.com) configuration and completing testing ([#344](https://github.com/sansan0/TrendRadar/issues/344))
-> - Thanks to [@ACANX](https://github.com/ACANX) for contributing Yandex Mail (yandex.com) configuration and completing testing ([#663](https://github.com/sansan0/TrendRadar/issues/663))
-> - Thanks to [@Sleepy-Tianhao](https://github.com/Sleepy-Tianhao) for contributing iCloud Mail (icloud.com) configuration and completing testing ([#728](https://github.com/sansan0/TrendRadar/issues/728))
+> - Thanks to [@DYZYD](https://github.com/DYZYD) for contributing 189 Mail (189.cn) configuration and completing self-send-receive testing ([#291](https://github.com/caiwnls/TrendRadar/issues/291))
+> - Thanks to [@longzhenren](https://github.com/longzhenren) for contributing Aliyun Mail (aliyun.com) configuration and completing testing ([#344](https://github.com/caiwnls/TrendRadar/issues/344))
+> - Thanks to [@ACANX](https://github.com/ACANX) for contributing Yandex Mail (yandex.com) configuration and completing testing ([#663](https://github.com/caiwnls/TrendRadar/issues/663))
+> - Thanks to [@Sleepy-Tianhao](https://github.com/Sleepy-Tianhao) for contributing iCloud Mail (icloud.com) configuration and completing testing ([#728](https://github.com/caiwnls/TrendRadar/issues/728))
 
 **Common Email Settings:**
 
@@ -2016,13 +2016,13 @@ Custom format
    - **Method 2**: Direct access `https://github.com/YourUsername/TrendRadar/actions`
 
    **Example comparison**:
-   - ❌ Author's project: `https://github.com/sansan0/TrendRadar/actions`
+   - ❌ Author's project: `https://github.com/caiwnls/TrendRadar/actions`
    - ✅ Your project: `https://github.com/YourUsername/TrendRadar/actions`
 
    **Testing steps**:
    1. Enter your project's Actions page
    2. Find **"Hot News Crawler"** and click in
-      - If you don't see this text, refer to [#109](https://github.com/sansan0/TrendRadar/issues/109) to solve
+      - If you don't see this text, refer to [#109](https://github.com/caiwnls/TrendRadar/issues/109) to solve
    3. Click **"Run workflow"** button on the right to run
    4. Wait about 1 minute, messages will be pushed to your configured platform
 
@@ -2193,7 +2193,7 @@ platforms:
     # Add more platforms...
 ```
 
-> 💡 **Shortcut**: If you don't know how to read source code, you can copy from others' organized [Platform Configuration Summary](https://github.com/sansan0/TrendRadar/issues/95)
+> 💡 **Shortcut**: If you don't know how to read source code, you can copy from others' organized [Platform Configuration Summary](https://github.com/caiwnls/TrendRadar/issues/95)
 
 > ⚠️ **Note**: More platforms is not always better, suggest choosing 10-15 core platforms. Too many platforms will cause information overload and actually reduce user experience.
 
@@ -2784,7 +2784,7 @@ TrendRadar provides two independent Docker images, deploy according to your need
 
    ```bash
    # Clone project to local
-   git clone https://github.com/sansan0/TrendRadar.git
+   git clone https://github.com/caiwnls/TrendRadar.git
    cd TrendRadar
    ```
 
@@ -2907,7 +2907,7 @@ If you need custom code modifications or build your own image:
 
 ```bash
 # Clone project
-git clone https://github.com/sansan0/TrendRadar.git
+git clone https://github.com/caiwnls/TrendRadar.git
 cd TrendRadar
 
 # Modify config files
@@ -3095,7 +3095,7 @@ Use docker compose to start both news push and MCP services:
 
 ```bash
 # Clone project (Recommended)
-git clone https://github.com/sansan0/TrendRadar.git
+git clone https://github.com/caiwnls/TrendRadar.git
 cd TrendRadar/docker
 docker compose up -d
 
@@ -3129,7 +3129,7 @@ docker run -d --name trendradar-mcp `
 
 Compose publishes container port `3333` on `127.0.0.1:3333` by default. `MCP_PORT` changes only the host port. When Nginx runs on the host, keep `MCP_HOST=127.0.0.1` and expose only HTTPS.
 
-Set `MCP_HTTP_TOKEN` to a random secret in the Compose environment, then run `docker compose up -d --force-recreate trendradar-mcp`. For standalone containers, pass `-e MCP_HTTP_TOKEN` to `docker run` to inherit it from the host. An empty value disables authentication. When enabled, clients must send `Authorization: Bearer <token>` with every request. Keep tokens out of URLs and source control. See the [Nginx and SSH tunnel examples](#https-reverse-proxy) and the [official MCP remote access guide](https://trendradar.sandev.cc/en/docs/mcp-remote/).
+Set `MCP_HTTP_TOKEN` to a random secret in the Compose environment, then run `docker compose up -d --force-recreate trendradar-mcp`. For standalone containers, pass `-e MCP_HTTP_TOKEN` to `docker run` to inherit it from the host. An empty value disables authentication. When enabled, clients must send `Authorization: Bearer <token>` with every request. Keep tokens out of URLs and source control. See the [Nginx and SSH tunnel examples](#https-reverse-proxy) and the [official MCP remote access guide](https://caiwnls.github.io/TrendRadar/en/docs/mcp-remote/).
 
 **Verify Service**:
 
@@ -3899,7 +3899,7 @@ Any client supporting Model Context Protocol can connect to TrendRadar:
 
 #### HTTP Mode
 
-The startup scripts and `uv run trendradar-mcp --transport http` listen on `http://127.0.0.1:3333/mcp` by default. To listen on all IPv4 interfaces, explicitly add `--host 0.0.0.0`. For remote access, configure `MCP_HTTP_TOKEN` and an [HTTPS reverse proxy](#https-reverse-proxy) (see also the [official MCP remote access guide](https://trendradar.sandev.cc/en/docs/mcp-remote/)). The stdio transport is unaffected.
+The startup scripts and `uv run trendradar-mcp --transport http` listen on `http://127.0.0.1:3333/mcp` by default. To listen on all IPv4 interfaces, explicitly add `--host 0.0.0.0`. For remote access, configure `MCP_HTTP_TOKEN` and an [HTTPS reverse proxy](#https-reverse-proxy) (see also the [official MCP remote access guide](https://caiwnls.github.io/TrendRadar/en/docs/mcp-remote/)). The stdio transport is unaffected.
 
 **Basic Config Template**:
 ```json
@@ -4077,27 +4077,27 @@ ssh -N -L 127.0.0.1:13333:127.0.0.1:3333 user@your-vps
 - If you have niche requirements, you can develop based on my project yourself, even with zero programming experience
 - All my open-source projects use my own **AI-assisted software** to improve development efficiency, this tool is now open-source
 - **Core Function**: Quickly filter project code to feed AI, you just need to add personal requirements
-- **Project Address**: https://github.com/sansan0/ai-code-context-helper
+- **Project Address**: https://github.com/caiwnls/ai-code-context-helper
 
 ### Other Projects
 
 > 📍 Chairman Mao's Footprint Map - Interactive dynamic display of complete trajectory 1893-1976. Welcome comrades to contribute data
 
-- https://github.com/sansan0/mao-map
+- https://github.com/caiwnls/mao-map
 
 > Bilibili Comment Data Visualization Analysis Software
 
-- https://github.com/sansan0/bilibili-comment-analyzer
+- https://github.com/caiwnls/bilibili-comment-analyzer
 
 
 ## Star History
 
 <!-- sync:star-history:start -->
-<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar">
+<a href="https://www.star-history.com/?type=date&repos=caiwnls%2Ftrendradar">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&legend=top-left" />
  </picture>
 </a>
 <!-- sync:star-history:end -->

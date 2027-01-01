@@ -1260,7 +1260,7 @@ ${TRENDRADAR_REPORT_CSS}
         <div class="footer">
             <div class="footer-content">
                 由 <span class="project-name">TrendRadar</span> 生成 ·
-                <a href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noopener noreferrer" class="footer-link">
+                <a href="https://github.com/caiwnls/TrendRadar" target="_blank" rel="noopener noreferrer" class="footer-link">
                     GitHub 开源项目
                 </a>
             </div>

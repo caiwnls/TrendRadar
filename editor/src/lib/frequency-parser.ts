@@ -5,7 +5,7 @@ const DEFAULT_HEADER = `# ══════════════════
 #                    TrendRadar 频率词配置文件
 #                         Version: 1.1.0
 # ═══════════════════════════════════════════════════════════════
-# 可视化配置编辑器地址: https://sansan0.github.io/TrendRadar/
+# 可视化配置编辑器地址: https://caiwnls.github.io/TrendRadar/
 `
 
 const REGEX_SYNTAX = /^\/(.+)\/([a-z]*)$/

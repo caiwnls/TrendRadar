@@ -248,7 +248,7 @@ export function TopNavBar({
     {
       key: 'sanframe',
       title: t('SanFrame 官网', 'SanFrame site'),
-      host: 'ocr.sandev.cc',
+      host: 'caiwnls.github.io/TrendRadar',
       hoverHint: t('了解新软件', 'Explore app'),
       tooltip: (
         <div className="space-y-1.5">
@@ -267,7 +267,7 @@ export function TopNavBar({
     {
       key: 'x',
       title: t('X 主页', 'X profile'),
-      host: 'x.com/heysandev',
+      host: 'x.com/jack_c10066',
       hoverHint: t('欢迎关注', 'Follow'),
       href: X_PROFILE_URL,
       icon: <XBrandIcon className="h-[18px] w-[18px]" />,
@@ -336,7 +336,7 @@ export function TopNavBar({
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 no-underline shrink-0"
-            title={t('访问 TrendRadar 官网 (trendradar.sandev.cc)', 'Visit TrendRadar Website')}
+            title={t('访问 TrendRadar 官网 (caiwnls.github.io/TrendRadar)', 'Visit TrendRadar Website')}
           >
             <span className="tr-brand-gradient text-[18px] font-bold tracking-[-0.02em]">
               TrendRadar
@@ -447,7 +447,7 @@ export function TopNavBar({
                               {t('TrendRadar 官网', 'TrendRadar Website')}
                             </strong>
                             <small className="truncate text-xs leading-snug text-[var(--text-muted)]">
-                              trendradar.sandev.cc
+                              caiwnls.github.io/TrendRadar
                             </small>
                           </span>
                         </a>
@@ -527,7 +527,7 @@ export function TopNavBar({
                               {t('GitHub 主页', 'GitHub profile')}
                             </strong>
                             <small className="truncate text-xs leading-snug text-[var(--text-muted)]">
-                              github.com/sansan0
+                              github.com/caiwnls
                             </small>
                           </span>
                         </a>
@@ -767,7 +767,7 @@ export function TopNavBar({
                                   {t('毛主席足迹地图', "Mao's Footprints Map")}
                                 </span>
                                 <small className="truncate text-[11px] leading-snug text-[var(--text-muted)]">
-                                  sansan0/mao-map
+                                  caiwnls/mao-map
                                 </small>
                               </span>
                             </span>

@@ -44,11 +44,11 @@ type StorageBackend = 'auto' | 'local' | 'remote'
 
 const DEFAULT_VERSION_URLS = {
   version_check_url:
-    'https://raw.githubusercontent.com/sansan0/TrendRadar/refs/heads/master/version',
+    'https://raw.githubusercontent.com/caiwnls/TrendRadar/refs/heads/master/version',
   configs_version_check_url:
-    'https://raw.githubusercontent.com/sansan0/TrendRadar/refs/heads/master/version_configs',
+    'https://raw.githubusercontent.com/caiwnls/TrendRadar/refs/heads/master/version_configs',
   mcp_version_check_url:
-    'https://raw.githubusercontent.com/sansan0/TrendRadar/refs/heads/master/version_mcp',
+    'https://raw.githubusercontent.com/caiwnls/TrendRadar/refs/heads/master/version_mcp',
 } as const
 
 const DEFAULT_BATCH_SIZES = {

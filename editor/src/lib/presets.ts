@@ -244,14 +244,14 @@ export const COMMON_TIMEZONES = [
   { value: 'UTC', labelZh: '协调世界时 (UTC)', labelEn: 'UTC' },
 ]
 
-export const OFFICIAL_SITE_URL = 'https://trendradar.sandev.cc'
+export const OFFICIAL_SITE_URL = 'https://caiwnls.github.io/TrendRadar'
 export const SANDEV_URL = 'https://sandev.cc'
-export const SANFRAME_URL = 'https://ocr.sandev.cc'
-export const GITHUB_REPO_URL = 'https://github.com/sansan0/TrendRadar'
-export const GITHUB_PROFILE_URL = 'https://github.com/sansan0'
-export const MAO_MAP_REPO_URL = 'https://github.com/sansan0/mao-map'
-export const MAO_MAP_SITE_URL = 'https://sansan0.github.io/mao-map/'
-export const X_PROFILE_URL = 'https://x.com/heysandev'
+export const SANFRAME_URL = 'https://caiwnls.github.io/TrendRadar'
+export const GITHUB_REPO_URL = 'https://github.com/caiwnls/TrendRadar'
+export const GITHUB_PROFILE_URL = 'https://github.com/caiwnls'
+export const MAO_MAP_REPO_URL = 'https://github.com/caiwnls/mao-map'
+export const MAO_MAP_SITE_URL = 'https://caiwnls.github.io/mao-map/'
+export const X_PROFILE_URL = 'https://x.com/jack_c10066'
 
 export function getOfficialDocUrl(slug: string, lang: Lang): string {
   const prefix = toTemplateLang(lang) === 'en' ? '/en' : '/zh'

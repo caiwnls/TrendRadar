@@ -3,7 +3,7 @@
 #                         Version: 1.0.0
 # ═══════════════════════════════════════════════════════════════
 #
-# 可视化配置编辑器地址: https://sansan0.github.io/TrendRadar/
+# 可视化配置编辑器地址: https://caiwnls.github.io/TrendRadar/
 #
 # 凡是左侧带 # 号的都是说明文字，不会生效。
 #

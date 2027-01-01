@@ -16,7 +16,7 @@ test('splitLocalizedPathname and buildPathForLang preserve root and GitHub Pages
   assert.deepEqual(splitLocalizedPathname('/en'), { basePath: '/', isEnglish: true })
   assert.deepEqual(splitLocalizedPathname('/en/index.html'), { basePath: '/', isEnglish: true })
 
-  // GitHub Pages project site: https://sansan0.github.io/TrendRadar/
+  // GitHub Pages project site: https://caiwnls.github.io/TrendRadar/
   assert.deepEqual(splitLocalizedPathname('/TrendRadar/'), { basePath: '/TrendRadar/', isEnglish: false })
   assert.deepEqual(splitLocalizedPathname('/TrendRadar'), { basePath: '/TrendRadar/', isEnglish: false })
   assert.deepEqual(splitLocalizedPathname('/TrendRadar/en/'), { basePath: '/TrendRadar/', isEnglish: true })
@@ -124,8 +124,8 @@ test('buildEditorUrl omits default values and preserves GitHub Pages basePath', 
 })
 
 test('canonical URL and document titles match active language and section', () => {
-  assert.equal(getCanonicalUrlForLang('zh'), 'https://sansan0.github.io/TrendRadar/')
-  assert.equal(getCanonicalUrlForLang('en'), 'https://sansan0.github.io/TrendRadar/en/')
+  assert.equal(getCanonicalUrlForLang('zh'), 'https://caiwnls.github.io/TrendRadar/')
+  assert.equal(getCanonicalUrlForLang('en'), 'https://caiwnls.github.io/TrendRadar/en/')
 
   const titleEn = buildDocumentTitle({
     lang: 'en',
@@ -158,6 +158,6 @@ test('parseEditorUrl and buildEditorUrl support all 8 languages cleanly via ?lan
     })
     assert.equal(parsed.lang, extra)
     assert.equal(parsed.section, 'push')
-    assert.equal(getCanonicalUrlForLang(extra), `https://sansan0.github.io/TrendRadar/?lang=${extra}`)
+    assert.equal(getCanonicalUrlForLang(extra), `https://caiwnls.github.io/TrendRadar/?lang=${extra}`)
   }
 })

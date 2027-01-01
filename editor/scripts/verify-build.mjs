@@ -124,14 +124,14 @@ const checks = [
     enHtmlSizeKb > 2 &&
     enHtmlSizeKb < 50 &&
     enHtml.includes('<html lang="en">') &&
-    enHtml.includes('rel="canonical" href="https://sansan0.github.io/TrendRadar/en/"')],
+    enHtml.includes('rel="canonical" href="https://caiwnls.github.io/TrendRadar/en/"')],
   ['en/index.html resolves all shared ../assets/* and ../favicon* paths cleanly for GitHub Pages', enAssetsValid],
   ['reciprocal hreflang links between zh-CN (/) and en (/en/) on both pages',
-    html.includes('hreflang="zh-CN" href="https://sansan0.github.io/TrendRadar/"') &&
-    html.includes('hreflang="en" href="https://sansan0.github.io/TrendRadar/en/"') &&
+    html.includes('hreflang="zh-CN" href="https://caiwnls.github.io/TrendRadar/"') &&
+    html.includes('hreflang="en" href="https://caiwnls.github.io/TrendRadar/en/"') &&
     html.includes('href="./en/"') &&
-    enHtml.includes('hreflang="zh-CN" href="https://sansan0.github.io/TrendRadar/"') &&
-    enHtml.includes('hreflang="en" href="https://sansan0.github.io/TrendRadar/en/"') &&
+    enHtml.includes('hreflang="zh-CN" href="https://caiwnls.github.io/TrendRadar/"') &&
+    enHtml.includes('hreflang="en" href="https://caiwnls.github.io/TrendRadar/en/"') &&
     enHtml.includes('href="../"')],
   ['no legacy 1.8MB docs/index.html in repo', !fs.existsSync(legacyDocsHtml)],
   ['zero external scripts', extScripts.length === 0 && enExtScripts.length === 0],
@@ -145,14 +145,14 @@ const checks = [
     html.includes('tr-seo-shell') && html.includes('<h1>') && enHtml.includes('tr-seo-shell') && enHtml.includes('<h1>')],
   ['SEO & GEO static files generated (.nojekyll, robots.txt, sitemap.xml, llms.txt) with bilingual URLs',
     ['.nojekyll', 'robots.txt', 'sitemap.xml', 'llms.txt'].every((f) => fs.existsSync(path.join(distDir, f))) &&
-    sitemapXml.includes('<loc>https://sansan0.github.io/TrendRadar/</loc>') &&
-    sitemapXml.includes('<loc>https://sansan0.github.io/TrendRadar/en/</loc>') &&
-    llmsTxt.includes('https://sansan0.github.io/TrendRadar/en/')],
+    sitemapXml.includes('<loc>https://caiwnls.github.io/TrendRadar/</loc>') &&
+    sitemapXml.includes('<loc>https://caiwnls.github.io/TrendRadar/en/</loc>') &&
+    llmsTxt.includes('https://caiwnls.github.io/TrendRadar/en/')],
   ['unified favicon assets present',
     ['favicon-32x32.png', 'favicon-64x64.png', 'apple-touch-icon.png'].every((f) => fs.existsSync(path.join(distDir, f)))],
-  ['contains trendradar.sandev.cc', jsBundle.includes('https://trendradar.sandev.cc')],
+  ['contains caiwnls.github.io/TrendRadar', jsBundle.includes('https://caiwnls.github.io/TrendRadar')],
   ['contains sandev.cc', jsBundle.includes('https://sandev.cc')],
-  ['contains ocr.sandev.cc', jsBundle.includes('https://ocr.sandev.cc')],
+  ['contains caiwnls.github.io/TrendRadar', jsBundle.includes('https://caiwnls.github.io/TrendRadar')],
   ['contains bundled config.yaml', jsBundle.includes('TrendRadar 配置文件')],
   ['contains bundled timeline.yaml', jsBundle.includes('morning_evening')],
   ['professional panes share compact header rows and one flexible body row', hasSharedProGrid(cssBundle)],

@@ -12,22 +12,22 @@ const REMOTE_ENDPOINTS: Array<{ kind: 'github' | 'jsdelivr'; host: string; base:
   {
     kind: 'github',
     host: 'raw.githubusercontent.com',
-    base: 'https://raw.githubusercontent.com/sansan0/TrendRadar/master/',
+    base: 'https://raw.githubusercontent.com/caiwnls/TrendRadar/master/',
   },
   {
     kind: 'jsdelivr',
     host: 'fastly.jsdelivr.net',
-    base: 'https://fastly.jsdelivr.net/gh/sansan0/TrendRadar@master/',
+    base: 'https://fastly.jsdelivr.net/gh/caiwnls/TrendRadar@master/',
   },
   {
     kind: 'jsdelivr',
     host: 'cdn.jsdelivr.net',
-    base: 'https://cdn.jsdelivr.net/gh/sansan0/TrendRadar@master/',
+    base: 'https://cdn.jsdelivr.net/gh/caiwnls/TrendRadar@master/',
   },
   {
     kind: 'jsdelivr',
     host: 'gcore.jsdelivr.net',
-    base: 'https://gcore.jsdelivr.net/gh/sansan0/TrendRadar@master/',
+    base: 'https://gcore.jsdelivr.net/gh/caiwnls/TrendRadar@master/',
   },
 ]
 

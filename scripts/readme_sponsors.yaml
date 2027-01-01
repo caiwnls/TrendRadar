@@ -11,35 +11,35 @@
 sponsor_cta:
   zh: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
+    <a href="https://caiwnls.github.io/TrendRadar/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
     </p>
   zh-tw: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/zh-tw/sponsors/">有意贊助？點擊查看贊助與合作詳情</a>
+    <a href="https://caiwnls.github.io/TrendRadar/zh-tw/sponsors/">有意贊助？點擊查看贊助與合作詳情</a>
     </p>
   en: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/en/sponsors/">Interested in sponsoring? View sponsorship and partnership details</a>
+    <a href="https://caiwnls.github.io/TrendRadar/en/sponsors/">Interested in sponsoring? View sponsorship and partnership details</a>
     </p>
   ko: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/ko/sponsors/">후원에 관심이 있으신가요? 후원 및 협업 안내 보기</a>
+    <a href="https://caiwnls.github.io/TrendRadar/ko/sponsors/">후원에 관심이 있으신가요? 후원 및 협업 안내 보기</a>
     </p>
   ja: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/ja/sponsors/">スポンサーシップをご検討中ですか？スポンサー・提携の詳細を見る</a>
+    <a href="https://caiwnls.github.io/TrendRadar/ja/sponsors/">スポンサーシップをご検討中ですか？スポンサー・提携の詳細を見る</a>
     </p>
   tr: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/tr/sponsors/">Sponsor olmak ister misiniz? Sponsorluk ve iş birliği ayrıntılarını görüntüleyin</a>
+    <a href="https://caiwnls.github.io/TrendRadar/tr/sponsors/">Sponsor olmak ister misiniz? Sponsorluk ve iş birliği ayrıntılarını görüntüleyin</a>
     </p>
   ru: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/ru/sponsors/">Хотите поддержать проект? Подробнее о спонсорстве и партнёрстве</a>
+    <a href="https://caiwnls.github.io/TrendRadar/ru/sponsors/">Хотите поддержать проект? Подробнее о спонсорстве и партнёрстве</a>
     </p>
   de: |
     <p align="center">
-    <a href="https://trendradar.sandev.cc/de/sponsors/">Möchten Sie das Projekt unterstützen? Informationen zu Sponsoring und Partnerschaften</a>
+    <a href="https://caiwnls.github.io/TrendRadar/de/sponsors/">Möchten Sie das Projekt unterstützen? Informationen zu Sponsoring und Partnerschaften</a>
     </p>
 
 # Active sponsors list (empty = render only sponsor_cta above).
@@ -62,13 +62,13 @@ sponsors: []
 sanframe:
   banner: "_image/banner-sanframe.webp"
   url:
-    zh: "https://ocr.sandev.cc/zh/"
-    zh-tw: "https://ocr.sandev.cc/zh/"
-    default: "https://ocr.sandev.cc/en/"
+    zh: "https://caiwnls.github.io/TrendRadar/zh/"
+    zh-tw: "https://caiwnls.github.io/TrendRadar/zh/"
+    default: "https://caiwnls.github.io/TrendRadar/en/"
   privacy_url:
-    zh: "https://ocr.sandev.cc/zh/privacy/"
-    zh-tw: "https://ocr.sandev.cc/zh/privacy/"
-    default: "https://ocr.sandev.cc/en/privacy/"
+    zh: "https://caiwnls.github.io/TrendRadar/zh/privacy/"
+    zh-tw: "https://caiwnls.github.io/TrendRadar/zh/privacy/"
+    default: "https://caiwnls.github.io/TrendRadar/en/privacy/"
   alt:
     zh: "访问 SanFrame 官网，了解剪贴板与资料管理工作台"
     zh-tw: "造訪 SanFrame 官網，了解剪貼簿與資料管理工作台"

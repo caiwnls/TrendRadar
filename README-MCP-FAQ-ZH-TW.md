@@ -9,7 +9,7 @@
 # TrendRadar MCP 工具使用問答
 
 <!-- sync:mcp-faq-version:start -->
-> MCP Server **v5.0.0** · 31 個工具 · 5 個資源 · [用戶端設定與遠端連線](README-ZH-TW.md#mcp-clients) · [官方 MCP 文件](https://trendradar.sandev.cc/zh-tw/docs/mcp-guide/)
+> MCP Server **v5.0.0** · 31 個工具 · 5 個資源 · [用戶端設定與遠端連線](README-ZH-TW.md#mcp-clients) · [官方 MCP 文件](https://caiwnls.github.io/TrendRadar/zh-tw/docs/mcp-guide/)
 <!-- sync:mcp-faq-version:end -->
 
 ## 首次連線
@@ -18,7 +18,7 @@
 2. Streamable HTTP 模式請先執行 `uv run trendradar-mcp --transport http`，再讓用戶端連線至 `http://127.0.0.1:3333/mcp`。`MCP_HTTP_TOKEN` 為空時停用驗證；設定後請重啟伺服器並在每次請求附上 `Authorization: Bearer <token>`。遠端連線請架設 HTTPS 反向代理並確認未帶權杖時回傳 `401`，或改用 SSH 通道。此權杖不影響 stdio。
 3. 先試著提問：「本機有哪些日期的資料？用 `search_news` 找出 2026 年 1 月 1 日提到 AI 的 5 則熱榜新聞並附上連結。」儲存庫內建 2025-12-30 至 2026-01-04 的熱榜與 RSS 範例資料。直接於對話框輸入提問即可；下方函式寫法用以說明用戶端呼叫的 MCP 工具與參數。
 
-請於用戶端選擇支援工具呼叫（Tool Calling）的任意 AI 模型（如 Claude、OpenAI、Gemini、DeepSeek、Ollama 或 SiliconFlow）。查詢本機資料時，MCP 伺服器本身不需要模型 API 金鑰。更多範例與用戶端設定模板請參閱 [官方 MCP 文件](https://trendradar.sandev.cc/zh-tw/docs/mcp-guide/) 或 [詳細版英文 FAQ](README-MCP-FAQ-EN.md)。
+請於用戶端選擇支援工具呼叫（Tool Calling）的任意 AI 模型（如 Claude、OpenAI、Gemini、DeepSeek、Ollama 或 SiliconFlow）。查詢本機資料時，MCP 伺服器本身不需要模型 API 金鑰。更多範例與用戶端設定模板請參閱 [官方 MCP 文件](https://caiwnls.github.io/TrendRadar/zh-tw/docs/mcp-guide/) 或 [詳細版英文 FAQ](README-MCP-FAQ-EN.md)。
 
 ## 工具總覽
 
@@ -386,7 +386,7 @@
 
 - **AI 自動摘要或省略部分新聞時：** 請明確下達指令：「請依序完整列出工具回傳的所有項目，不要摘要或省略，並標明實際總筆數。」
 - **查詢昨日或歷史資料回傳空白時：** 先執行 `list_available_dates(source="local")` 確認 `news` / `rss` / `search` 各自有哪些日期，或以 `sync_from_remote` 從遠端儲存補齊。
-- **遇到 `401` 或連線失敗時：** HTTP 模式請確認伺服器正監聽 `127.0.0.1:3333/mcp`，且 `Authorization: Bearer <token>` 與 `MCP_HTTP_TOKEN` 一致；stdio 模式請確認用戶端工作目錄位於專案根目錄。詳見 [遠端安全連線指南](https://trendradar.sandev.cc/zh-tw/docs/mcp-remote/)。
+- **遇到 `401` 或連線失敗時：** HTTP 模式請確認伺服器正監聽 `127.0.0.1:3333/mcp`，且 `Authorization: Bearer <token>` 與 `MCP_HTTP_TOKEN` 一致；stdio 模式請確認用戶端工作目錄位於專案根目錄。詳見 [遠端安全連線指南](https://caiwnls.github.io/TrendRadar/zh-tw/docs/mcp-remote/)。
 - **多工具串接提問範例：** 「先用 `list_available_dates` 確認最近 7 天的可用日期，再用 `analyze_topic_trend` 分析 AI 話題熱度變化，接著用 `aggregate_news` 整併重複報導，最後整理一份重點簡報。」
 
-[↑ TrendRadar](README-ZH-TW.md) · [官方 MCP 文件](https://trendradar.sandev.cc/zh-tw/docs/mcp-guide/) · [詳細版英文 FAQ](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
+[↑ TrendRadar](README-ZH-TW.md) · [官方 MCP 文件](https://caiwnls.github.io/TrendRadar/zh-tw/docs/mcp-guide/) · [詳細版英文 FAQ](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)

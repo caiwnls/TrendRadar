@@ -1,4 +1,4 @@
-> [← 返回主文档](README.md) · [MCP 工具使用问答](README-MCP-FAQ.md) · [官网 MCP 指南](https://trendradar.sandev.cc/zh/docs/mcp/)
+> [← 返回主文档](README.md) · [MCP 工具使用问答](README-MCP-FAQ.md) · [官网 MCP 指南](https://caiwnls.github.io/TrendRadar/zh/docs/mcp/)
 
 # TrendRadar × Cherry Studio 部署指南 🍒
 

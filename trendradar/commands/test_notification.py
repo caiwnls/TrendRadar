@@ -22,7 +22,7 @@ def _build_test_report_data(ctx: AppContext) -> Dict:
                     {
                         "title": title,
                         "source_name": "TrendRadar",
-                        "url": "https://github.com/sansan0/TrendRadar",
+                        "url": "https://github.com/caiwnls/TrendRadar",
                         "mobile_url": "",
                         "ranks": [1],
                         "rank_threshold": ctx.rank_threshold,

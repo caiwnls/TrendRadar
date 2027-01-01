@@ -9,7 +9,7 @@
 # Häufige Fragen zu TrendRadar MCP
 
 <!-- sync:mcp-faq-version:start -->
-> MCP Server **v5.0.0** · 31 Werkzeuge · 5 Ressourcen · [Client-Einrichtung & Fernzugriff](README-DE.md#mcp-clients) · [Offizielle MCP-Doku](https://trendradar.sandev.cc/de/docs/mcp-guide/)
+> MCP Server **v5.0.0** · 31 Werkzeuge · 5 Ressourcen · [Client-Einrichtung & Fernzugriff](README-DE.md#mcp-clients) · [Offizielle MCP-Doku](https://caiwnls.github.io/TrendRadar/de/docs/mcp-guide/)
 <!-- sync:mcp-faq-version:end -->
 
 ## Erste Verbindung
@@ -18,7 +18,7 @@
 2. Für Streamable HTTP starten Sie `uv run trendradar-mcp --transport http` und verbinden den Client mit `http://127.0.0.1:3333/mcp`. Bleibt `MCP_HTTP_TOKEN` leer, ist die Authentifizierung aus. Nach dem Setzen starten Sie den Server neu und senden bei jeder Anfrage `Authorization: Bearer <token>`. Für Fernzugriff richten Sie einen HTTPS-Reverse-Proxy ein und prüfen, ob Anfragen ohne Token `401` liefern, oder nutzen einen SSH-Tunnel. Der Token gilt nur für HTTP.
 3. Probieren Sie „Für welche Tage liegen lokale Daten vor? Finde mit `search_news` fünf Schlagzeilen zu AI vom 1. Januar 2026 mit Links.“ Das Repository enthält Beispielranglisten und RSS-Einträge vom 30.12.2025 bis 04.01.2026. Geben Sie die Fragen im Chat ein. Die Funktionsschreibweise zeigt, welches MCP-Werkzeug der Client mit welchen Argumenten aufruft.
 
-Wählen Sie im Client ein beliebiges KI-Modell mit Werkzeugunterstützung (z. B. Claude, OpenAI, Gemini, DeepSeek, Ollama oder SiliconFlow). Zum Lesen lokaler Daten benötigt der MCP-Server selbst keinen Modell-API-Schlüssel. Weitere Beispiele und Client-Vorlagen finden Sie in der [offiziellen MCP-Dokumentation](https://trendradar.sandev.cc/de/docs/mcp-guide/) sowie in der [vollständigen englischen MCP-FAQ](README-MCP-FAQ-EN.md).
+Wählen Sie im Client ein beliebiges KI-Modell mit Werkzeugunterstützung (z. B. Claude, OpenAI, Gemini, DeepSeek, Ollama oder SiliconFlow). Zum Lesen lokaler Daten benötigt der MCP-Server selbst keinen Modell-API-Schlüssel. Weitere Beispiele und Client-Vorlagen finden Sie in der [offiziellen MCP-Dokumentation](https://caiwnls.github.io/TrendRadar/de/docs/mcp-guide/) sowie in der [vollständigen englischen MCP-FAQ](README-MCP-FAQ-EN.md).
 
 ## Werkzeugübersicht
 
@@ -386,7 +386,7 @@ Ohne `channel` erhalten Sie Formate, Einschränkungen und Hinweise für alle Kan
 
 - **Die KI fasst Ergebnisse zusammen oder lässt Einträge weg:** Bitten Sie ausdrücklich um: *„Liste alle zurückgegebenen Einträge der Reihe nach ohne Zusammenfassung auf und nenne die Gesamtzahl.“*
 - **Leere Antwort bei historischen Daten (z. B. gestern):** Prüfen Sie zuerst mit `list_available_dates(source="local")` die vorhandenen Tage für `news`, `rss` und `search`, oder synchronisieren Sie fehlende Tage per `sync_from_remote`.
-- **`401` oder Verbindungsfehler:** Prüfen Sie bei HTTP, ob der Server lokal auf `127.0.0.1:3333/mcp` läuft und der Header `Authorization: Bearer <token>` exakt zu `MCP_HTTP_TOKEN` passt; bei stdio muss der Client im Projektverzeichnis starten. Siehe [Fernzugriff-Doku](https://trendradar.sandev.cc/de/docs/mcp-remote/).
+- **`401` oder Verbindungsfehler:** Prüfen Sie bei HTTP, ob der Server lokal auf `127.0.0.1:3333/mcp` läuft und der Header `Authorization: Bearer <token>` exakt zu `MCP_HTTP_TOKEN` passt; bei stdio muss der Client im Projektverzeichnis starten. Siehe [Fernzugriff-Doku](https://caiwnls.github.io/TrendRadar/de/docs/mcp-remote/).
 - **Mehrstufiger Analyse-Prompt:** *„Prüfe zuerst mit `list_available_dates` die verfügbaren Tage der letzten Woche, analysiere dann mit `analyze_topic_trend` den Verlauf zu AI, fasse Duplikate per `aggregate_news` zusammen und erstelle einen kurzen Bericht.“*
 
-[↑ TrendRadar](README-DE.md) · [Offizielle MCP-Doku](https://trendradar.sandev.cc/de/docs/mcp-guide/) · [Ausführliche FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
+[↑ TrendRadar](README-DE.md) · [Offizielle MCP-Doku](https://caiwnls.github.io/TrendRadar/de/docs/mcp-guide/) · [Ausführliche FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)

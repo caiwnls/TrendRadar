@@ -3,10 +3,10 @@
 # Sponsor & promotion copy/banners live separately in scripts/readme_sponsors.yaml
 # to preserve strict commit isolation.
 
-repo: "sansan0/TrendRadar"
-repo_slug_lower: "sansan0/trendradar"
-x_handle: "heysandev"
-site_base: "https://trendradar.sandev.cc"
+repo: "caiwnls/TrendRadar"
+repo_slug_lower: "caiwnls/trendradar"
+x_handle: "jack_c10066"
+site_base: "https://caiwnls.github.io/TrendRadar"
 banner_src: "_image/banner.webp"
 badge_colors:
   label: "34495E"
@@ -121,8 +121,8 @@ languages:
       wechat_title: "硅基茶水間"
       qq_alt: "TrendRadar QQ 群 QR Code，群號 1007671021"
     star_history_alt: "TrendRadar GitHub Star History 走勢圖"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} 個工具 · {resources} 個資源 · [用戶端設定與遠端連線]({readme}#mcp-clients) · [官方 MCP 文件](https://trendradar.sandev.cc/zh-tw/docs/mcp-guide/)"
-    baseline_note: "> 📌 本快速指南對應 **TrendRadar {synced_app}** · **MCP {synced_mcp}**。完整更新歷程與詳細參考：[官方文件](https://trendradar.sandev.cc/zh-tw/docs/quick-start/) · [完整更新日誌 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} 個工具 · {resources} 個資源 · [用戶端設定與遠端連線]({readme}#mcp-clients) · [官方 MCP 文件](https://caiwnls.github.io/TrendRadar/zh-tw/docs/mcp-guide/)"
+    baseline_note: "> 📌 本快速指南對應 **TrendRadar {synced_app}** · **MCP {synced_mcp}**。完整更新歷程與詳細參考：[官方文件](https://caiwnls.github.io/TrendRadar/zh-tw/docs/quick-start/) · [完整更新日誌 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"
 
   - code: en
     label: "English"
@@ -189,8 +189,8 @@ languages:
       wechat_title: "TrendRadar WeChat Official Account (Chinese)"
       qq_alt: "TrendRadar QQ 그룹 QR 코드, 그룹 번호 1007671021"
     star_history_alt: "TrendRadar GitHub Star History 차트"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · 도구 {tools}개 · 리소스 {resources}개 · [클라이언트 설정 및 원격 접속]({readme}#mcp-clients) · [공식 MCP 문서](https://trendradar.sandev.cc/ko/docs/mcp-guide/)"
-    baseline_note: "> 📌 이 빠른 가이드는 **TrendRadar {synced_app}** · **MCP {synced_mcp}** 기준으로 작성되었습니다. 전체 변경 이력과 상세 레퍼런스: [공식 문서](https://trendradar.sandev.cc/ko/docs/quick-start/) · [전체 변경 로그 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · 도구 {tools}개 · 리소스 {resources}개 · [클라이언트 설정 및 원격 접속]({readme}#mcp-clients) · [공식 MCP 문서](https://caiwnls.github.io/TrendRadar/ko/docs/mcp-guide/)"
+    baseline_note: "> 📌 이 빠른 가이드는 **TrendRadar {synced_app}** · **MCP {synced_mcp}** 기준으로 작성되었습니다. 전체 변경 이력과 상세 레퍼런스: [공식 문서](https://caiwnls.github.io/TrendRadar/ko/docs/quick-start/) · [전체 변경 로그 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"
 
   - code: ja
     label: "日本語"
@@ -221,8 +221,8 @@ languages:
       wechat_title: "TrendRadar WeChat Official Account (Chinese)"
       qq_alt: "TrendRadar QQ グループ QR コード（グループ番号 1007671021）"
     star_history_alt: "TrendRadar GitHub Star History グラフ"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · ツール {tools} 件 · リソース {resources} 件 · [クライアント設定とリモート接続]({readme}#mcp-clients) · [公式 MCP ドキュメント](https://trendradar.sandev.cc/ja/docs/mcp-guide/)"
-    baseline_note: "> 📌 このクイックガイドは **TrendRadar {synced_app}** · **MCP {synced_mcp}** 基準です。全更新履歴と詳細リファレンス: [公式ドキュメント](https://trendradar.sandev.cc/ja/docs/quick-start/) · [完全版更新履歴 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · ツール {tools} 件 · リソース {resources} 件 · [クライアント設定とリモート接続]({readme}#mcp-clients) · [公式 MCP ドキュメント](https://caiwnls.github.io/TrendRadar/ja/docs/mcp-guide/)"
+    baseline_note: "> 📌 このクイックガイドは **TrendRadar {synced_app}** · **MCP {synced_mcp}** 基準です。全更新履歴と詳細リファレンス: [公式ドキュメント](https://caiwnls.github.io/TrendRadar/ja/docs/quick-start/) · [完全版更新履歴 (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"
 
   - code: tr
     label: "Türkçe"
@@ -253,8 +253,8 @@ languages:
       wechat_title: "TrendRadar WeChat Official Account (Chinese)"
       qq_alt: "TrendRadar QQ grubu QR kodu, grup numarası 1007671021"
     star_history_alt: "TrendRadar GitHub Star History Grafiği"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} araç · {resources} kaynak · [İstemci kurulumu ve uzaktan erişim]({readme}#mcp-clients) · [Resmî MCP belgeleri](https://trendradar.sandev.cc/tr/docs/mcp-guide/)"
-    baseline_note: "> 📌 Bu hızlı rehber **TrendRadar {synced_app}** · **MCP {synced_mcp}** sürümüne dayanır. Tam sürüm geçmişi ve ayrıntılı başvuru: [Resmî Belgeler](https://trendradar.sandev.cc/tr/docs/quick-start/) · [Tam Sürüm Notları (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} araç · {resources} kaynak · [İstemci kurulumu ve uzaktan erişim]({readme}#mcp-clients) · [Resmî MCP belgeleri](https://caiwnls.github.io/TrendRadar/tr/docs/mcp-guide/)"
+    baseline_note: "> 📌 Bu hızlı rehber **TrendRadar {synced_app}** · **MCP {synced_mcp}** sürümüne dayanır. Tam sürüm geçmişi ve ayrıntılı başvuru: [Resmî Belgeler](https://caiwnls.github.io/TrendRadar/tr/docs/quick-start/) · [Tam Sürüm Notları (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"
 
   - code: ru
     label: "Русский"
@@ -285,8 +285,8 @@ languages:
       wechat_title: "TrendRadar WeChat Official Account (Chinese)"
       qq_alt: "QR-код QQ-группы TrendRadar, номер группы 1007671021"
     star_history_alt: "График Star History репозитория TrendRadar"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · Инструментов: {tools} · Ресурсов: {resources} · [Настройка клиента и удалённый доступ]({readme}#mcp-clients) · [Документация MCP](https://trendradar.sandev.cc/ru/docs/mcp-guide/)"
-    baseline_note: "> 📌 Это краткое руководство соответствует **TrendRadar {synced_app}** · **MCP {synced_mcp}**. Полная история изменений и справочник: [Официальная документация](https://trendradar.sandev.cc/ru/docs/quick-start/) · [Полный список изменений (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · Инструментов: {tools} · Ресурсов: {resources} · [Настройка клиента и удалённый доступ]({readme}#mcp-clients) · [Документация MCP](https://caiwnls.github.io/TrendRadar/ru/docs/mcp-guide/)"
+    baseline_note: "> 📌 Это краткое руководство соответствует **TrendRadar {synced_app}** · **MCP {synced_mcp}**. Полная история изменений и справочник: [Официальная документация](https://caiwnls.github.io/TrendRadar/ru/docs/quick-start/) · [Полный список изменений (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"
 
   - code: de
     label: "Deutsch"
@@ -317,5 +317,5 @@ languages:
       wechat_title: "TrendRadar WeChat Official Account (Chinese)"
       qq_alt: "TrendRadar QQ-Gruppe QR-Code, Gruppennummer 1007671021"
     star_history_alt: "TrendRadar GitHub Star History Diagramm"
-    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} Werkzeuge · {resources} Ressourcen · [Client-Einrichtung & Fernzugriff]({readme}#mcp-clients) · [Offizielle MCP-Doku](https://trendradar.sandev.cc/de/docs/mcp-guide/)"
-    baseline_note: "> 📌 Diese Kurzfassung entspricht **TrendRadar {synced_app}** · **MCP {synced_mcp}**. Vollständiger Änderungsverlauf und Referenz: [Offizielle Dokumentation](https://trendradar.sandev.cc/de/docs/quick-start/) · [Vollständiges Changelog (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/sansan0/TrendRadar/releases)"
+    mcp_faq_version: "> MCP Server **v{mcp_version}** · {tools} Werkzeuge · {resources} Ressourcen · [Client-Einrichtung & Fernzugriff]({readme}#mcp-clients) · [Offizielle MCP-Doku](https://caiwnls.github.io/TrendRadar/de/docs/mcp-guide/)"
+    baseline_note: "> 📌 Diese Kurzfassung entspricht **TrendRadar {synced_app}** · **MCP {synced_mcp}**. Vollständiger Änderungsverlauf und Referenz: [Offizielle Dokumentation](https://caiwnls.github.io/TrendRadar/de/docs/quick-start/) · [Vollständiges Changelog (EN)](README-EN.md#-changelog) · [GitHub Releases](https://github.com/caiwnls/TrendRadar/releases)"

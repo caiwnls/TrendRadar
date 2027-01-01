@@ -9,7 +9,7 @@
 # TrendRadar MCP 사용 가이드와 자주 묻는 질문
 
 <!-- sync:mcp-faq-version:start -->
-> MCP Server **v5.0.0** · 도구 31개 · 리소스 5개 · [클라이언트 설정 및 원격 접속](README-KO.md#mcp-clients) · [공식 MCP 문서](https://trendradar.sandev.cc/ko/docs/mcp-guide/)
+> MCP Server **v5.0.0** · 도구 31개 · 리소스 5개 · [클라이언트 설정 및 원격 접속](README-KO.md#mcp-clients) · [공식 MCP 문서](https://caiwnls.github.io/TrendRadar/ko/docs/mcp-guide/)
 <!-- sync:mcp-faq-version:end -->
 
 ## 처음 연결하기
@@ -18,7 +18,7 @@
 2. Streamable HTTP는 `uv run trendradar-mcp --transport http`로 서버를 시작한 뒤 `http://127.0.0.1:3333/mcp`에 연결합니다. `MCP_HTTP_TOKEN`이 비어 있으면 인증이 꺼집니다. 값을 설정한 뒤 서버를 다시 시작하고 요청마다 `Authorization: Bearer <token>`을 보내세요. 원격에서는 HTTPS 리버스 프록시를 설정하고 토큰 없는 요청에 `401`이 오는지 확인하거나 SSH 터널을 사용하세요. stdio에는 적용되지 않습니다.
 3. 먼저 “로컬에 어떤 날짜의 데이터가 있어? `search_news`로 2026년 1월 1일에 AI를 언급한 뉴스 5건을 찾아 링크와 함께 보여 줘”라고 물어보세요. 저장소에 2025-12-30부터 2026-01-04까지의 인기 뉴스와 RSS 예제가 있습니다. 아래 질문은 채팅창에 입력하세요. 함수 표기는 클라이언트가 호출할 MCP 도구와 인수를 보여 줍니다.
 
-클라이언트에서 도구 호출을 지원하는 원하는 AI 모델(Claude, OpenAI, Gemini, DeepSeek, Ollama, SiliconFlow 등)을 선택하세요. 로컬 데이터를 조회할 때 MCP 서버 자체에는 모델 API 키가 필요하지 않습니다. 자세한 클라이언트 설정과 확장 프롬프트는 [공식 MCP 문서](https://trendradar.sandev.cc/ko/docs/mcp-guide/) 또는 [상세 FAQ (EN)](README-MCP-FAQ-EN.md)를 참고하세요.
+클라이언트에서 도구 호출을 지원하는 원하는 AI 모델(Claude, OpenAI, Gemini, DeepSeek, Ollama, SiliconFlow 등)을 선택하세요. 로컬 데이터를 조회할 때 MCP 서버 자체에는 모델 API 키가 필요하지 않습니다. 자세한 클라이언트 설정과 확장 프롬프트는 [공식 MCP 문서](https://caiwnls.github.io/TrendRadar/ko/docs/mcp-guide/) 또는 [상세 FAQ (EN)](README-MCP-FAQ-EN.md)를 참고하세요.
 
 ## 도구 한눈에 보기
 
@@ -386,7 +386,7 @@
 
 - **AI가 결과를 자동으로 요약하거나 일부만 표시할 때:** “반환된 모든 항목을 요약하지 말고 순서대로 전부 표시하고, 실제 전체 건수도 알려 줘”라고 요청하세요.
 - **어제 또는 과거 데이터 조회 결과가 비어 있을 때:** 먼저 `list_available_dates(source="local")`로 `news` / `rss` / `search`별 저장 날짜를 확인하거나 `sync_from_remote`로 원격 저장소에서 동기화하세요.
-- **`401` 오류 또는 연결 실패:** HTTP 모드에서는 `127.0.0.1:3333/mcp` 실행 여부와 `Authorization: Bearer <token>` 값이 `MCP_HTTP_TOKEN`과 일치하는지 확인하세요. stdio 모드에서는 작업 디렉터리가 프로젝트 루트인지 점검합니다. 자세한 내용은 [원격 접속 가이드](https://trendradar.sandev.cc/ko/docs/mcp-remote/)를 참고하세요.
+- **`401` 오류 또는 연결 실패:** HTTP 모드에서는 `127.0.0.1:3333/mcp` 실행 여부와 `Authorization: Bearer <token>` 값이 `MCP_HTTP_TOKEN`과 일치하는지 확인하세요. stdio 모드에서는 작업 디렉터리가 프로젝트 루트인지 점검합니다. 자세한 내용은 [원격 접속 가이드](https://caiwnls.github.io/TrendRadar/ko/docs/mcp-remote/)를 참고하세요.
 - **다중 도구 조합 프롬프트 예시:** “먼저 `list_available_dates`로 최근 7일간의 데이터 날짜를 확인하고, `analyze_topic_trend`로 AI 관심도 변화를 분석한 뒤 `aggregate_news`로 중복 기사를 묶어 핵심 보고서를 작성해 줘.”
 
-[↑ TrendRadar](README-KO.md) · [공식 MCP 문서](https://trendradar.sandev.cc/ko/docs/mcp-guide/) · [상세 FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
+[↑ TrendRadar](README-KO.md) · [공식 MCP 문서](https://caiwnls.github.io/TrendRadar/ko/docs/mcp-guide/) · [상세 FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)

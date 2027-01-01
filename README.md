@@ -2,7 +2,7 @@
 
 <!-- sync:banner:start -->
 <p align="center">
-  <a href="https://github.com/sansan0/TrendRadar" title="TrendRadar">
+  <a href="https://github.com/caiwnls/TrendRadar" title="TrendRadar">
     <img src="_image/banner.webp" alt="TrendRadar – News briefings tailored to your interests" width="100%">
   </a>
 </p>
@@ -11,7 +11,7 @@
 最快 <strong>30 秒</strong>部署的热点助手 —— 告别无效刷屏，只看真正关心的新闻资讯
 
 <!-- sync:site-links:start -->
-<a href="https://trendradar.sandev.cc/zh/" title="TrendRadar 官方网站"><strong>🌐 官方网站</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/quick-start/" title="TrendRadar 官网文档"><strong>📖 官网文档</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/self-hosted-sources/" title="AI 自建热榜数据源"><strong>AI 自建热榜数据源</strong></a>
+<a href="https://caiwnls.github.io/TrendRadar/zh/" title="TrendRadar 官方网站"><strong>🌐 官方网站</strong></a> · <a href="https://caiwnls.github.io/TrendRadar/zh/docs/quick-start/" title="TrendRadar 官网文档"><strong>📖 官网文档</strong></a> · <a href="https://caiwnls.github.io/TrendRadar/zh/docs/self-hosted-sources/" title="AI 自建热榜数据源"><strong>AI 自建热榜数据源</strong></a>
 <!-- sync:site-links:end -->
 
 <!-- sync:feature-badges:start -->
@@ -40,17 +40,17 @@
 <!-- sync:feature-badges:end -->
 
 <!-- sync:rank-badges:start -->
-<a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="sansan0%2FTrendRadar | Trendshift" width="250" height="55"/></a>
-<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=sansan0/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=sansan0/trendradar" width="196" height="55" /></picture></a>
+<a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="caiwnls%2FTrendRadar | Trendshift" width="250" height="55"/></a>
+<a href="https://www.star-history.com/?type=date&repos=caiwnls%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=caiwnls/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=caiwnls/trendradar" width="196" height="55" /></picture></a>
 <!-- sync:rank-badges:end -->
 
 <!-- sync:core-badges:start -->
-[![GitHub Stars](https://img.shields.io/github/stars/sansan0/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=FFC21A)](https://github.com/sansan0/TrendRadar/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/sansan0/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=4DE4BD)](https://github.com/sansan0/TrendRadar/network/members)
-[![Follow @heysandev on X](https://img.shields.io/badge/follow-heysandev-D7373F?style=flat-square&logo=x&logoColor=white)](https://x.com/heysandev)
+[![GitHub Stars](https://img.shields.io/github/stars/caiwnls/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=FFC21A)](https://github.com/caiwnls/TrendRadar/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/caiwnls/TrendRadar?style=flat&labelColor=34495E&logo=github&logoColor=white&color=4DE4BD)](https://github.com/caiwnls/TrendRadar/network/members)
+[![Follow @jack_c10066 on X](https://img.shields.io/badge/follow-jack_c10066-D7373F?style=flat-square&logo=x&logoColor=white)](https://x.com/jack_c10066)
 <br>
 [![License](https://img.shields.io/badge/license-GPL--3.0-DDE7EF.svg?style=flat&labelColor=34495E)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v6.13.0-7C3AED.svg?style=flat&labelColor=34495E)](https://github.com/sansan0/TrendRadar)
+[![Version](https://img.shields.io/badge/version-v6.13.0-7C3AED.svg?style=flat&labelColor=34495E)](https://github.com/caiwnls/TrendRadar)
 [![MCP](https://img.shields.io/badge/MCP-v5.0.0-C52477.svg?style=flat&labelColor=34495E)](#mcp-clients)
 [![TrendRadar Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar?style=flat&labelColor=34495E&color=58D5FF&logo=docker&logoColor=white&label=TrendRadar%20Pulls)](https://hub.docker.com/r/wantcat/trendradar)
 [![MCP Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar-mcp?style=flat&labelColor=34495E&color=58D5FF&logo=docker&logoColor=white&label=MCP%20Pulls)](https://hub.docker.com/r/wantcat/trendradar-mcp)
@@ -204,7 +204,7 @@
 
 <!-- sync:sponsors:start -->
 <p align="center">
-<a href="https://trendradar.sandev.cc/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
+<a href="https://caiwnls.github.io/TrendRadar/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
 </p>
 <!-- sync:sponsors:end -->
 
@@ -244,18 +244,18 @@
 ### 🧩 作者的另一款工具 · SanFrame
 
 <!-- sync:sanframe:start -->
-<a href="https://ocr.sandev.cc/zh/"><img src="_image/banner-sanframe.webp" alt="访问 SanFrame 官网，了解剪贴板与资料管理工作台" width="100%"></a>
+<a href="https://caiwnls.github.io/TrendRadar/zh/"><img src="_image/banner-sanframe.webp" alt="访问 SanFrame 官网，了解剪贴板与资料管理工作台" width="100%"></a>
 
 **拖一拖，零碎内容就能成组。** 截图、复制的文字和文件随手收在本机，直接拖进笔记、画板或计划。随时回看关联原图，用完一键归档。还可按需接入 AI、跨设备互传。
 
-**[了解并下载 SanFrame →](https://ocr.sandev.cc/zh/)** · Windows / macOS · 全部功能免费 · 无需账号 · [零遥测](https://ocr.sandev.cc/zh/privacy/)
+**[了解并下载 SanFrame →](https://caiwnls.github.io/TrendRadar/zh/)** · Windows / macOS · 全部功能免费 · 无需账号 · [零遥测](https://caiwnls.github.io/TrendRadar/zh/privacy/)
 <!-- sync:sanframe:end -->
 
 <br>
 
 ## 📝 更新日志
 
-> **📌 查看最新更新**：**[原仓库更新日志](https://github.com/sansan0/TrendRadar?tab=readme-ov-file#-更新日志)** ：
+> **📌 查看最新更新**：**[原仓库更新日志](https://github.com/caiwnls/TrendRadar?tab=readme-ov-file#-更新日志)** ：
 - **提示**：建议查看【历史更新】，明确具体的【功能内容】
 
 
@@ -326,7 +326,7 @@
 
 ### 2026/05/15 - v6.7.0
 
-- **Markdown 导出**：报告导出下拉菜单新增 Markdown 格式，一键生成带链接的结构化文本，方便 LLM 二次加工和跨平台分享（[#1121](https://github.com/sansan0/TrendRadar/issues/1121)）
+- **Markdown 导出**：报告导出下拉菜单新增 Markdown 格式，一键生成带链接的结构化文本，方便 LLM 二次加工和跨平台分享（[#1121](https://github.com/caiwnls/TrendRadar/issues/1121)）
 - **RSS guid 去重**：RSS 存储新增 guid 字段，去重优先级改为 guid > url，解决同一文章因 URL 变化导致重复入库的问题
 - **空标题防护**：解析器、渲染层、翻译回填全链路增加空标题兜底逻辑，确保无标题条目也能正常显示
 - **翻译质量增强**：翻译提示词要求保留编号顺序，空翻译结果不再覆盖原始标题
@@ -502,7 +502,7 @@
 
 **🔧 配置优化**
 
-- **频率词配置增强**：新增 `[组别名]` 语法，支持 `#` 注释行，配置更清晰（感谢 [@songge8](https://github.com/sansan0/TrendRadar/issues/752) 提出的建议）
+- **频率词配置增强**：新增 `[组别名]` 语法，支持 `#` 注释行，配置更清晰（感谢 [@songge8](https://github.com/caiwnls/TrendRadar/issues/752) 提出的建议）
 - **环境变量支持**：AI 分析相关配置支持环境变量覆盖（`AI_API_KEY`、`AI_PROVIDER` 等）
 
 > 💡 详细配置教程见 [让 AI 帮我分析热点](#12-让-ai-帮我分析热点)
@@ -703,7 +703,7 @@
 > 📖 **详细配置教程**：[快速开始 - Bark 推送](#-快速开始)
 
 **🐛 Bug 修复**
-- 修复 `config.yaml` 中 `ntfy_server_url` 配置不生效的问题 ([#345](https://github.com/sansan0/TrendRadar/issues/345))
+- 修复 `config.yaml` 中 `ntfy_server_url` 配置不生效的问题 ([#345](https://github.com/caiwnls/TrendRadar/issues/345))
 
 **🔧 升级说明**：
 - **GitHub Fork 用户**：更新 `main.py`、`config/config.yaml`、`.github/workflows/crawler.yml`
@@ -818,7 +818,7 @@
 
 ### 2025/10/10 - v2.4.3
 
-> 感谢 [nidaye996](https://github.com/sansan0/TrendRadar/issues/98) 发现的体验问题
+> 感谢 [nidaye996](https://github.com/caiwnls/TrendRadar/issues/98) 发现的体验问题
 
 - **更新内容**：
     - 重构"静默推送模式"命名为"推送时间窗口控制"，提升功能理解度
@@ -860,7 +860,7 @@
 
 ### 2025/09/26 - v2.3.2
 
-- 修正了邮件通知配置检查被遗漏的问题（[#88](https://github.com/sansan0/TrendRadar/issues/88)）
+- 修正了邮件通知配置检查被遗漏的问题（[#88](https://github.com/caiwnls/TrendRadar/issues/88)）
 
 **修复说明**：
 - 解决了即使正确配置邮件通知，系统仍提示"未配置任何webhook"的问题
@@ -963,7 +963,7 @@
 ### 2025/06/21 - v1.2.1
 
 在本版本之前的旧版本，不仅 main.py 需要复制替换， crawler.yml 也需要你复制替换
-https://github.com/sansan0/TrendRadar/blob/master/.github/workflows/crawler.yml
+https://github.com/caiwnls/TrendRadar/blob/master/.github/workflows/crawler.yml
 
 ### 2025/06/19 - v1.2.0
 
@@ -1087,7 +1087,7 @@ frequency_words.txt 文件增加了一个【必须词】功能，使用 + 号
 
 界面支持简体中文、繁体中文、英语、德语、日语、韩语、俄语和土耳其语。配置模板提供中英文两种版本。
 
-👉 **在线体验**：[https://sansan0.github.io/TrendRadar/](https://sansan0.github.io/TrendRadar/)
+👉 **在线体验**：[https://caiwnls.github.io/TrendRadar/](https://caiwnls.github.io/TrendRadar/)
 
 <img src="_image/editor.png" alt="可视化配置编辑器" width="80%">
 
@@ -1323,7 +1323,7 @@ GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare
 
 ## 🚀 快速开始
 
-> **提醒**：建议先 **[查看最新官方文档](https://github.com/sansan0/TrendRadar?tab=readme-ov-file)**，确保配置步骤是最新的。
+> **提醒**：建议先 **[查看最新官方文档](https://github.com/caiwnls/TrendRadar?tab=readme-ov-file)**，确保配置步骤是最新的。
 
 ### 请选择适合你的部署方式
 
@@ -1360,7 +1360,7 @@ GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare
    **2. 克隆并运行**
 
    ```bash
-   git clone https://github.com/sansan0/TrendRadar.git
+   git clone https://github.com/caiwnls/TrendRadar.git
    cd TrendRadar
    uv sync          # 自动安装 Python 和项目依赖
    uv run python -m trendradar
@@ -1380,7 +1380,7 @@ GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare
 
    > ⚠️ 提醒：
    > - 后续文档中提到的 "Fork" 均可理解为 "Use this template"
-   > - 使用 Fork 可能导致运行异常，详见 [Issue #606](https://github.com/sansan0/TrendRadar/issues/606)
+   > - 使用 Fork 可能导致运行异常，详见 [Issue #606](https://github.com/caiwnls/TrendRadar/issues/606)
 
    <br>
 
@@ -1650,14 +1650,14 @@ GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare
    > **自动识别**：使用以上邮箱时，无需手动配置 `EMAIL_SMTP_SERVER` 和 `EMAIL_SMTP_PORT`，系统会自动识别。
    >
    > **反馈说明**：
-   > - 如果你使用**其他邮箱**测试成功，欢迎开 [Issues](https://github.com/sansan0/TrendRadar/issues) 告知，我会添加到支持列表
-   > - 如果上述邮箱配置有误或无法使用，也请开 [Issues](https://github.com/sansan0/TrendRadar/issues) 反馈，帮助改进项目
+   > - 如果你使用**其他邮箱**测试成功，欢迎开 [Issues](https://github.com/caiwnls/TrendRadar/issues) 告知，我会添加到支持列表
+   > - 如果上述邮箱配置有误或无法使用，也请开 [Issues](https://github.com/caiwnls/TrendRadar/issues) 反馈，帮助改进项目
    >
    > **特别感谢**：
-   > - 感谢 [@DYZYD](https://github.com/DYZYD) 贡献天翼邮箱（189.cn）配置并完成自发自收测试 ([#291](https://github.com/sansan0/TrendRadar/issues/291))
-   > - 感谢 [@longzhenren](https://github.com/longzhenren) 贡献阿里云邮箱（aliyun.com）配置并完成测试 ([#344](https://github.com/sansan0/TrendRadar/issues/344))
-   > - 感谢 [@ACANX](https://github.com/ACANX) 贡献 Yandex 邮箱（yandex.com）配置并完成测试 ([#663](https://github.com/sansan0/TrendRadar/issues/663))
-   > - 感谢 [@Sleepy-Tianhao](https://github.com/Sleepy-Tianhao) 贡献 iCloud 邮箱（icloud.com）配置并完成测试 ([#728](https://github.com/sansan0/TrendRadar/issues/728))
+   > - 感谢 [@DYZYD](https://github.com/DYZYD) 贡献天翼邮箱（189.cn）配置并完成自发自收测试 ([#291](https://github.com/caiwnls/TrendRadar/issues/291))
+   > - 感谢 [@longzhenren](https://github.com/longzhenren) 贡献阿里云邮箱（aliyun.com）配置并完成测试 ([#344](https://github.com/caiwnls/TrendRadar/issues/344))
+   > - 感谢 [@ACANX](https://github.com/ACANX) 贡献 Yandex 邮箱（yandex.com）配置并完成测试 ([#663](https://github.com/caiwnls/TrendRadar/issues/663))
+   > - 感谢 [@Sleepy-Tianhao](https://github.com/Sleepy-Tianhao) 贡献 iCloud 邮箱（icloud.com）配置并完成测试 ([#728](https://github.com/caiwnls/TrendRadar/issues/728))
 
    **常见邮箱设置：**
 
@@ -2064,13 +2064,13 @@ GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare
    - **方法二**：直接访问 `https://github.com/你的用户名/TrendRadar/actions`
 
    **示例对比**：
-   - ❌ 作者的项目：`https://github.com/sansan0/TrendRadar/actions`
+   - ❌ 作者的项目：`https://github.com/caiwnls/TrendRadar/actions`
    - ✅ 你的项目：`https://github.com/你的用户名/TrendRadar/actions`
 
    **测试步骤**：
    1. 进入你项目的 Actions 页面
    2. 找到 **"Get Hot News"**(必须得是这个字)点进去，点击右侧的 **"Run workflow"** 按钮运行 
-      - 如果看不到该字样，参照 [#109](https://github.com/sansan0/TrendRadar/issues/109) 解决
+      - 如果看不到该字样，参照 [#109](https://github.com/caiwnls/TrendRadar/issues/109) 解决
    3. 3 分钟左右，消息会推送到你配置的平台
 
    <br>
@@ -2245,7 +2245,7 @@ platforms:
     # 添加更多平台...
 ```
 
-> 💡 **快捷方式**：如果不会看源代码，可以复制他人整理好的 [平台配置汇总](https://github.com/sansan0/TrendRadar/issues/95)
+> 💡 **快捷方式**：如果不会看源代码，可以复制他人整理好的 [平台配置汇总](https://github.com/caiwnls/TrendRadar/issues/95)
 
 > ⚠️ **注意**：平台不是越多越好，建议选择 10-15 个核心平台。过多平台会导致信息过载，反而降低使用体验。
 
@@ -2831,7 +2831,7 @@ TrendRadar 提供两个独立的 Docker 镜像，可根据需求选择部署：
 
    ```bash
    # 克隆项目到本地
-   git clone https://github.com/sansan0/TrendRadar.git
+   git clone https://github.com/caiwnls/TrendRadar.git
    cd TrendRadar
    ```
 
@@ -2956,7 +2956,7 @@ TrendRadar 提供两个独立的 Docker 镜像，可根据需求选择部署：
 
 ```bash
 # 克隆项目
-git clone https://github.com/sansan0/TrendRadar.git
+git clone https://github.com/caiwnls/TrendRadar.git
 cd TrendRadar
 
 # 修改配置文件
@@ -4082,27 +4082,27 @@ ssh -N -L 127.0.0.1:13333:127.0.0.1:3333 user@your-vps
 - 如果你有小众需求，完全可以基于我的项目自行开发，零编程基础的也可以试试
 - 我所有的开源项目或多或少都使用了自己写的**AI辅助软件**来提升开发效率，这款工具已开源
 - **核心功能**：迅速筛选项目代码喂给AI，你只需要补充个人需求即可
-- **项目地址**：https://github.com/sansan0/ai-code-context-helper
+- **项目地址**：https://github.com/caiwnls/ai-code-context-helper
 
 ### 其余项目
 
 > 📍 毛主席足迹地图 - 交互式动态展示1893-1976年完整轨迹。欢迎诸位同志贡献数据
 
-- https://github.com/sansan0/mao-map
+- https://github.com/caiwnls/mao-map
 
 > 哔哩哔哩(bilibili)评论区数据可视化分析软件
 
-- https://github.com/sansan0/bilibili-comment-analyzer
+- https://github.com/caiwnls/bilibili-comment-analyzer
 
 
 ## Star History
 
 <!-- sync:star-history:start -->
-<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar">
+<a href="https://www.star-history.com/?type=date&repos=caiwnls%2Ftrendradar">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=caiwnls/trendradar&type=date&legend=top-left" />
  </picture>
 </a>
 <!-- sync:star-history:end -->

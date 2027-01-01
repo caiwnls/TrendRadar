@@ -9,7 +9,7 @@
 # TrendRadar MCP — вопросы и ответы
 
 <!-- sync:mcp-faq-version:start -->
-> MCP Server **v5.0.0** · Инструментов: 31 · Ресурсов: 5 · [Настройка клиента и удалённый доступ](README-RU.md#mcp-clients) · [Документация MCP](https://trendradar.sandev.cc/ru/docs/mcp-guide/)
+> MCP Server **v5.0.0** · Инструментов: 31 · Ресурсов: 5 · [Настройка клиента и удалённый доступ](README-RU.md#mcp-clients) · [Документация MCP](https://caiwnls.github.io/TrendRadar/ru/docs/mcp-guide/)
 <!-- sync:mcp-faq-version:end -->
 
 ## Первое подключение
@@ -18,7 +18,7 @@
 2. Для Streamable HTTP запустите `uv run trendradar-mcp --transport http` и подключитесь к `http://127.0.0.1:3333/mcp`. При пустом `MCP_HTTP_TOKEN` проверка отключена. Задав токен, перезапустите сервер и передавайте `Authorization: Bearer <token>` в каждом запросе. Для удалённого доступа настройте обратный прокси с HTTPS и проверьте, что без токена приходит `401`, либо используйте туннель SSH. На stdio токен не влияет.
 3. Для начала спросите «За какие даты есть локальные данные? Найди через `search_news` пять новостей об AI за 1 января 2026 года со ссылками». В репозитории есть примеры рейтингов и RSS за 2025-12-30 — 2026-01-04. Вводите вопросы в чат. Здесь запись в виде вызова функции показывает инструмент MCP и его аргументы.
 
-Выберите в клиенте любую ИИ-модель с поддержкой вызова инструментов (например, Claude, OpenAI, Gemini, DeepSeek, Ollama или SiliconFlow). Для чтения локальных данных самому серверу MCP ключ модели не требуется. Дополнительные примеры и настройки клиентов см. в [официальной документации MCP](https://trendradar.sandev.cc/ru/docs/mcp-guide/) и в [подробном FAQ (EN)](README-MCP-FAQ-EN.md).
+Выберите в клиенте любую ИИ-модель с поддержкой вызова инструментов (например, Claude, OpenAI, Gemini, DeepSeek, Ollama или SiliconFlow). Для чтения локальных данных самому серверу MCP ключ модели не требуется. Дополнительные примеры и настройки клиентов см. в [официальной документации MCP](https://caiwnls.github.io/TrendRadar/ru/docs/mcp-guide/) и в [подробном FAQ (EN)](README-MCP-FAQ-EN.md).
 
 ## Список инструментов
 
@@ -386,7 +386,7 @@
 
 - **ИИ сокращает список или пропускает записи:** попросите прямо: *«Выведи все возвращённые записи по порядку без сокращений и укажи их общее количество».*
 - **Пустой ответ за вчера или прошлые даты:** сначала проверьте доступные даты по типам `news`, `rss` и `search` через `list_available_dates(source="local")` или подтяните архив через `sync_from_remote`.
-- **Ошибка `401` или сбой подключения:** в режиме HTTP проверьте, что сервер слушает `127.0.0.1:3333/mcp`, а заголовок `Authorization: Bearer <token>` совпадает с `MCP_HTTP_TOKEN`; в режиме stdio клиент должен запускаться из корня проекта. Подробнее см. в [руководстве по удалённому доступу](https://trendradar.sandev.cc/ru/docs/mcp-remote/).
+- **Ошибка `401` или сбой подключения:** в режиме HTTP проверьте, что сервер слушает `127.0.0.1:3333/mcp`, а заголовок `Authorization: Bearer <token>` совпадает с `MCP_HTTP_TOKEN`; в режиме stdio клиент должен запускаться из корня проекта. Подробнее см. в [руководстве по удалённому доступу](https://caiwnls.github.io/TrendRadar/ru/docs/mcp-remote/).
 - **Пример цепочки из нескольких инструментов:** *«Сначала проверь через `list_available_dates` доступные даты за последнюю неделю, затем проанализируй динамику темы AI через `analyze_topic_trend`, сгруппируй повторы через `aggregate_news` и подготовь краткую сводку».*
 
-[↑ TrendRadar](README-RU.md) · [Документация MCP](https://trendradar.sandev.cc/ru/docs/mcp-guide/) · [Подробный FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
+[↑ TrendRadar](README-RU.md) · [Документация MCP](https://caiwnls.github.io/TrendRadar/ru/docs/mcp-guide/) · [Подробный FAQ (EN)](README-MCP-FAQ-EN.md) · [MCP Server](mcp_server/server.py)
